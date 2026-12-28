@@ -1,0 +1,325 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f9e9ee">
+<title>Nuestra historia apenas comienza ♡</title>
+<style>
+:root {
+  --rosa: #c87590;
+  --rosa-claro: #f9e9ee;
+  --vino: #80445b;
+  --texto: #55434b;
+  --blanco: #fffdfc;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  color: var(--texto);
+  background: linear-gradient(150deg,#fffaf8,#f9e9ee,#fffaf8);
+  font-family: Georgia, serif;
+}
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 18px;
+  padding: 15px 8px;
+  background: #fffaf4ed;
+  border-bottom: 1px solid #efd5de;
+  backdrop-filter: blur(10px);
+}
+nav a {
+  color: var(--vino);
+  text-decoration: none;
+  font: 12px Arial;
+}
+main { width: min(800px,92%); margin: auto; padding: 25px 0 45px; }
+.hero,.card {
+  background: #ffffffeb;
+  border: 1px solid #efd5de;
+  border-radius: 23px;
+  box-shadow: 0 10px 30px #80445b12;
+}
+.hero { text-align: center; padding: 65px 22px; }
+.card { padding: 28px; margin: 22px 0; }
+.label {
+  color: var(--rosa);
+  font: 11px Arial;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+h1 {
+  color: var(--vino);
+  font-size: clamp(38px,8vw,62px);
+  line-height: 1.05;
+  font-weight: normal;
+}
+h2 { color: var(--vino); font-weight: normal; font-size: 29px; }
+h3 { color: var(--vino); font-weight: normal; }
+p { font-size: 17px; line-height: 1.8; }
+.lead { max-width: 540px; margin: auto; font-size: 19px; }
+.heart { color: var(--rosa); font-size: 30px; margin: 15px; }
+.button {
+  display: inline-block;
+  background: var(--rosa);
+  color: white;
+  padding: 13px 23px;
+  border-radius: 30px;
+  text-decoration: none;
+  font: 14px Arial;
+  border: none;
+  cursor: pointer;
+}
+.poem {
+  background: #fff7f4;
+  border: 1px solid #f1dce2;
+  padding: 23px;
+  border-radius: 17px;
+  text-align: center;
+  margin-top: 20px;
+}
+.poem p { font-style: italic; }
+.center { text-align: center; }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(190px,1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+.placeholder {
+  min-height: 185px;
+  padding: 22px;
+  border: 1px dashed #d6a0b2;
+  background: #fff7f9;
+  border-radius: 17px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #986b7b;
+}
+.memory img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+.caption { font: 13px Arial; color: #986b7b; }
+.entry {
+  border-left: 3px solid #d995aa;
+  padding: 6px 0 6px 17px;
+  margin: 22px 0;
+}
+.entry small { color: var(--rosa); font: 11px Arial; }
+.letter {
+  padding: 22px;
+  border-radius: 17px;
+  background: #fff7f4;
+  border: 1px solid #f1dce2;
+}
+footer {
+  text-align: center;
+  font: 12px Arial;
+  color: #997987;
+  padding: 25px 10px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <a href="#inicio">INICIO</a>
+  <a href="#poema">POEMA</a>
+  <a href="#galeria">FOTOGRAFÍAS</a>
+  <a href="#diario">DIARIO</a>
+  <a href="#carta">CARTA</a>
+</nav>
+
+<main>
+
+<!-- PORTADA -->
+<section class="hero" id="inicio">
+  <div class="label">Un pequeño detalle para ti</div>
+  <div class="heart">♡</div>
+  <h1>Nuestra historia<br>apenas comienza</h1>
+  <p class="lead">
+    No sé cuántas páginas tendrá esta historia,
+    pero me gustaría descubrirlas contigo,
+    poquito a poquito.
+  </p>
+  <br>
+  <a class="button" href="#poema">Entrar a nuestro pequeño mundo ♡</a>
+  <div class="heart">✧</div>
+  <p>Felices dos meses.</p>
+</section>
+
+<!-- POEMA -->
+<section class="card center" id="poema">
+  <div class="label">Unas palabras para ti</div>
+  <h2>Qué bonito coincidir</h2>
+
+  <div class="poem">
+    <p>
+      No prometo conocer el futuro,<br>
+      ni tener todas las respuestas;<br>
+      solamente quiero disfrutar<br>
+      de esta bonita coincidencia.
+    </p>
+    <p>
+      Que nunca falten las sonrisas,<br>
+      las pláticas y los buenos días;<br>
+      que cada pequeño momento<br>
+      se convierta en una alegría.
+    </p>
+    <p>
+      Hoy tenemos un comienzo,<br>
+      mañana algo por descubrir;<br>
+      y entre tantas casualidades,<br>
+      qué bonito es coincidir contigo.
+    </p>
+    <div class="heart">♡</div>
+  </div>
+</section>
+
+<!-- GALERÍA -->
+<section class="card" id="galeria">
+  <div class="label">Recuerdos que iremos guardando</div>
+  <h2>Nuestra galería 📷</h2>
+  <p>
+    Todavía tenemos muchos momentos por vivir.
+    Aquí iremos guardando algunos de los que
+    queramos recordar.
+  </p>
+
+  <div class="grid">
+    <div class="placeholder">
+      ♡<br><br>
+      Nuestra primera fotografía<br>
+      <small>Un recuerdo por agregar</small>
+    </div>
+    <div class="placeholder">
+      ♡<br><br>
+      Una próxima salida<br>
+      <small>Un momento por vivir</small>
+    </div>
+    <div class="placeholder">
+      ♡<br><br>
+      Una sonrisa para recordar<br>
+      <small>Una foto que llegará después</small>
+    </div>
+  </div>
+
+  <!--
+  PARA AGREGAR FOTOS:
+  Sube tus fotografías a una carpeta llamada fotos.
+  Después sustituye un espacio vacío por este ejemplo:
+
+  <div class="memory">
+    <img src="fotos/foto1.jpg" alt="Nuestro recuerdo">
+    <p class="caption">Un día especial ♡</p>
+  </div>
+
+  -->
+</section>
+
+<!-- DIARIO -->
+<section class="card" id="diario">
+  <div class="label">Pequeños capítulos</div>
+  <h2>Nuestro diario ♡</h2>
+  <p>
+    No todos los recuerdos necesitan ser extraordinarios.
+    A veces los momentos más sencillos son los que
+    más bonito se recuerdan.
+  </p>
+
+  <div class="entry">
+    <small>NUESTROS DOS MESES</small>
+    <h3>El comienzo de algo bonito</h3>
+    <p>
+      Dos meses compartiendo momentos, conociéndonos
+      y descubriendo poco a poco lo que nos gusta
+      de esta compañía.
+    </p>
+  </div>
+
+  <div class="entry">
+    <small>PRÓXIMO RECUERDO</small>
+    <h3>Esta página espera una nueva historia</h3>
+    <p>
+      Aquí escribiremos alguna de nuestras próximas
+      aventuras. Todavía no sabemos cuál será,
+      pero ya habrá algo que contar.
+    </p>
+  </div>
+</section>
+
+<!-- CARTA -->
+<section class="card" id="carta">
+  <div class="label">Para ti, con cariño</div>
+  <h2>Una pequeña carta</h2>
+
+  <div class="letter">
+    <p>
+      A veces pienso en cómo comenzó todo.
+      Te veía en la preparatoria y no imaginaba
+      que un día me animaría a mandarte aquel
+      mensaje por Facebook.
+    </p>
+    <p>
+      Después llegó nuestra primera cita que no
+      pudo ser, una segunda oportunidad, nuestras
+      pláticas y aquel primer beso.
+    </p>
+    <p>
+      También recuerdo aquella flor que tenía
+      pensada para ti y que finalmente llegó
+      en nuestro primer mes.
+    </p>
+    <p>
+      Nuestra historia todavía está comenzando
+      y no quiero adelantarme a escribir lo que
+      aún no vivimos.
+    </p>
+    <p>
+      Prefiero disfrutar cada momento, seguir
+      conociéndote y llenar poco a poco este
+      pequeño espacio de recuerdos.
+    </p>
+    <p><strong>Gracias por estos dos meses. ♡</strong></p>
+  </div>
+</section>
+
+<!-- FUTURO -->
+<section class="card center">
+  <div class="label">Una página reservada</div>
+  <h2>Un año después... ♡</h2>
+  <p>
+    Este espacio todavía está vacío.
+    No sabemos qué fotografías, historias
+    o aventuras habrá aquí cuando llegue ese día.
+  </p>
+  <p>
+    Lo bonito será regresar y descubrir
+    todo lo que habremos vivido.
+  </p>
+  <div class="heart">♡</div>
+  <p><em>Continuará...</em></p>
+</section>
+
+</main>
+
+<footer>
+  Hecho con cariño para alguien especial ♡<br>
+  Una historia que apenas comienza.
+</footer>
+
+</body>
+</html>
